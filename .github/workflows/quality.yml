@@ -15,6 +15,7 @@ jobs:
     uses: benvon/reusable-workflows/.github/workflows/go-quality.yml@f70796de0a6527dbed267a64835c3cc81b8144e0
     with:
       quality_command: make ci-local
+      golangci_lint_version: '2.9.0'
       coverage_file: coverage.out
       upload_codecov: true
       codecov_flags: unittests
