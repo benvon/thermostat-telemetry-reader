@@ -52,7 +52,7 @@ TTR emits three types of documents:
 
 ### Prerequisites
 
-- Go 1.23+ (latest patch release)
+- Go 1.26.12 or later
 - Ecobee account with API access
 - Elasticsearch cluster (optional, can use other sinks)
 - SQLite3 development libraries (for persistent offset storage)

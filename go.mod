@@ -1,6 +1,6 @@
 module github.com/benvon/thermostat-telemetry-reader
 
-go 1.25.9
+go 1.26.12
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.44
