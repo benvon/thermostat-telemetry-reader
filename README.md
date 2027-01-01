@@ -316,3 +316,4 @@ For support and questions:
 - Check the documentation in the `docs/` directory
 - Review the example configurations in `examples/`
 - Read the architecture documentation for design details
+<!-- Temporary PR for hosted QA verification. -->
